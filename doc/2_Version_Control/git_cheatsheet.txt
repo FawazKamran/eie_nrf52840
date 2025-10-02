@@ -1,0 +1,12 @@
+git init        - Initialize a new Git repository
+git status      - Show the working tree status
+git add <file>  - Stage changes to be committed
+git commit -m ""- Commit staged changes with a message
+git log         - Show commit history
+git branch      - List, create, or delete branches
+git checkout    - Switch branches or restore files
+git merge       - Merge changes from another branch
+git pull        - Fetch and merge changes from remote
+git push        - Push local commits to remote
+git fetch       - Download objects and refs from remote
+git rebase      - Reapply commits on top of another base
