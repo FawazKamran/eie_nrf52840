@@ -10,3 +10,8 @@ git pull        - Fetch and merge changes from remote
 git push        - Push local commits to remote
 git fetch       - Download objects and refs from remote
 git rebase      - Reapply commits on top of another base
+git add         - Stage changes to be committed
+git status      - Show the working tree status
+git log         - Show commit history
+git diff        - Show changes between commits or working tree
+-u <remote> <branch> with git push — Sets upstream for branch so future pushes are simpler
